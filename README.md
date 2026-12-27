@@ -1,4 +1,4 @@
-## Hi there 👋
+Peka is brainrot
 
 <!--
 **Sangsangaplaz/Sangsangaplaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
